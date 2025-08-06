@@ -1,0 +1,161 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\0f8c9327-5f96-4caa-983a-726d71ce7069_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\0f8c9327-5f96-4caa-983a-726d71ce7069_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\1fe1f41b-49da-4e86-958c-73f789c4f1e3_gg.jpg",
+      "PackagePath": "staticwebassets\\images\\1fe1f41b-49da-4e86-958c-73f789c4f1e3_gg.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\22a12f47-56ad-4474-b191-2e658db974ad_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\22a12f47-56ad-4474-b191-2e658db974ad_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\2864721c-3e97-44bc-b070-d907e135a519_images.jpeg",
+      "PackagePath": "staticwebassets\\images\\2864721c-3e97-44bc-b070-d907e135a519_images.jpeg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\2d55d143-d823-46ff-a9d3-42424592eb5c_images.jpeg",
+      "PackagePath": "staticwebassets\\images\\2d55d143-d823-46ff-a9d3-42424592eb5c_images.jpeg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\37128906-f257-4512-ae02-87571a72c2a7_download.jpg",
+      "PackagePath": "staticwebassets\\images\\37128906-f257-4512-ae02-87571a72c2a7_download.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\3dc311e5-27a6-4f8e-abe2-aa79155f2551_images.jpg",
+      "PackagePath": "staticwebassets\\images\\3dc311e5-27a6-4f8e-abe2-aa79155f2551_images.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\41c3f7ca-1c87-4f99-b9c9-5799bd305781_boston-public-library-YoK5pBcSY8s-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\41c3f7ca-1c87-4f99-b9c9-5799bd305781_boston-public-library-YoK5pBcSY8s-unsplash.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\46733444-4bc7-413c-a9be-724c69a0a836_images.jpg",
+      "PackagePath": "staticwebassets\\images\\46733444-4bc7-413c-a9be-724c69a0a836_images.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\47fcbd57-df0f-4ee8-8e72-7c4c4f34741f_fantasy-bird-illustration.jpg",
+      "PackagePath": "staticwebassets\\images\\47fcbd57-df0f-4ee8-8e72-7c4c4f34741f_fantasy-bird-illustration.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\499ee745-b5fb-44fb-a8aa-e7f97ec621df_qq.jpg",
+      "PackagePath": "staticwebassets\\images\\499ee745-b5fb-44fb-a8aa-e7f97ec621df_qq.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\59668eb8-c0db-422e-8efc-5e90261540aa_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\59668eb8-c0db-422e-8efc-5e90261540aa_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\64cc2573-37f3-4ee2-8ebf-58aa3649f6aa_ddd.jpg",
+      "PackagePath": "staticwebassets\\images\\64cc2573-37f3-4ee2-8ebf-58aa3649f6aa_ddd.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\693fd3a8-cce0-4b27-8e04-74ff1d9e762b_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\693fd3a8-cce0-4b27-8e04-74ff1d9e762b_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\6d9a0368-2557-42e2-861d-3eebea3a3ded_boston-public-library-YoK5pBcSY8s-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\6d9a0368-2557-42e2-861d-3eebea3a3ded_boston-public-library-YoK5pBcSY8s-unsplash.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\859be7eb-819d-4ab8-9405-030d70a1515f_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\859be7eb-819d-4ab8-9405-030d70a1515f_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\95ad4d31-0134-47b4-9308-53dbb47c68a0_images.jpeg",
+      "PackagePath": "staticwebassets\\images\\95ad4d31-0134-47b4-9308-53dbb47c68a0_images.jpeg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\95b57ac4-c5f4-4d8e-a5bd-79b59c7e27fb_bb.jpg",
+      "PackagePath": "staticwebassets\\images\\95b57ac4-c5f4-4d8e-a5bd-79b59c7e27fb_bb.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\9f8c685c-f757-475d-acb6-3c2eeab73eae_noimage.jpeg",
+      "PackagePath": "staticwebassets\\images\\9f8c685c-f757-475d-acb6-3c2eeab73eae_noimage.jpeg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\a8bf9aef-1702-4e61-8635-10d12384a608_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\a8bf9aef-1702-4e61-8635-10d12384a608_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\c8abcaf6-812a-4afc-84d1-ba9b18649399_images.jpg",
+      "PackagePath": "staticwebassets\\images\\c8abcaf6-812a-4afc-84d1-ba9b18649399_images.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\cb38794c-5ccd-4e73-96da-b3f3e3de8635_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\cb38794c-5ccd-4e73-96da-b3f3e3de8635_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\ce22b78e-9a34-4798-8825-c1c73b2ebe89_download.jpg",
+      "PackagePath": "staticwebassets\\images\\ce22b78e-9a34-4798-8825-c1c73b2ebe89_download.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\cf255956-4931-4170-af2a-49c270738898_boston-public-library-YoK5pBcSY8s-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\cf255956-4931-4170-af2a-49c270738898_boston-public-library-YoK5pBcSY8s-unsplash.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\daf6015b-0599-46ee-8b49-cb0e6e83ae6b_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\daf6015b-0599-46ee-8b49-cb0e6e83ae6b_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\db79175c-bc42-4b29-8e4a-99bc07407f36_download.jpg",
+      "PackagePath": "staticwebassets\\images\\db79175c-bc42-4b29-8e4a-99bc07407f36_download.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\de4b1c72-5e4f-4cdb-aef3-9bfc5f2ffa4a_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\de4b1c72-5e4f-4cdb-aef3-9bfc5f2ffa4a_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\e7bd7416-2f9a-4fd6-8494-097fd9ce12bd_bb.jpg",
+      "PackagePath": "staticwebassets\\images\\e7bd7416-2f9a-4fd6-8494-097fd9ce12bd_bb.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\ec5d1aa7-6aab-427d-b665-90803975f4eb_boston-public-library-YoK5pBcSY8s-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\ec5d1aa7-6aab-427d-b665-90803975f4eb_boston-public-library-YoK5pBcSY8s-unsplash.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\fe24aac1-a7fd-480d-b788-5626542ab1c9_aa.jpg",
+      "PackagePath": "staticwebassets\\images\\fe24aac1-a7fd-480d-b788-5626542ab1c9_aa.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\images\\noimage.jpg",
+      "PackagePath": "staticwebassets\\images\\noimage.jpg"
+    },
+    {
+      "Id": "E:\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\ArtManagementCoreMvcSPACRUD\\wwwroot\\jquery\\jquery.min.js",
+      "PackagePath": "staticwebassets\\jquery\\jquery.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ArtManagementCoreMvcSPACRUD.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ArtManagementCoreMvcSPACRUD.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ArtManagementCoreMvcSPACRUD.props",
+      "PackagePath": "build\\ArtManagementCoreMvcSPACRUD.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ArtManagementCoreMvcSPACRUD.props",
+      "PackagePath": "buildMultiTargeting\\ArtManagementCoreMvcSPACRUD.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ArtManagementCoreMvcSPACRUD.props",
+      "PackagePath": "buildTransitive\\ArtManagementCoreMvcSPACRUD.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

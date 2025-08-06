@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <link href="~/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <title>@ViewBag.Title</title>
+</head>
+<body>
+    <div class="container">
+        <ul>
+            <li>
+                <a class="nav-link" asp-action="Index" asp-controller="Sales">Sale List</a>
+            </li>
+        </ul>
+        @RenderBody()
+    </div>
+    <script src="~/bootstrap/js/bootstrap.min.js"></script>
+    <script src="~/jquery/jquery.min.js"></script>
+    @RenderSection("scripts",required:false)
+</body>
+</html>

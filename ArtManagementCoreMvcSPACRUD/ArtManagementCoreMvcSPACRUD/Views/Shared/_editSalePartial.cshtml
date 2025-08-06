@@ -1,0 +1,106 @@
+﻿@model SaleViewModel
+<div class="modal-header">
+    <h4>Add new Sale</h4>
+</div>
+<div class="modal-body">
+    <form asp-action="EditSale" method="post" enctype="multipart/form-data">
+       
+        <div class="row">
+            <input type="hidden" name="SaleId" value="@Model.SaleId" />
+            <input type="hidden" name="OldImageUrl" value="@Model.ImageUrl" />
+            <div class="col-md-7">
+                <h4>Sale Information</h4>
+                <div asp-validation-summary="All" class="text-danger"></div>
+
+                <div class="form-group">
+                    <label asp-for="CustomerName" class="control-label"></label>
+                    <input asp-for="CustomerName" class="form-control" />
+                    <span asp-validation-for="CustomerName" class="text-danger"></span>
+                </div>
+               
+                <div class="form-group">
+                    <label asp-for="InvoiceNo" class="control-label"></label>
+                    <input asp-for="InvoiceNo" class="form-control" />
+                    <span asp-validation-for="InvoiceNo" class="text-danger"></span>
+                </div>
+                <div class="form-group form-check">
+                    <label class="form-check-label">
+                        <input class="form-check-input" asp-for="Ispaid" /> @Html.DisplayNameFor(model => model.Ispaid)
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label asp-for="InvoiceDate" class="control-label"></label>
+                    <input asp-for="InvoiceDate" class="form-control" />
+                    <span asp-validation-for="InvoiceDate" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="CustomerTypeId" class="control-label"></label>
+                    <select asp-for="CustomerTypeId" class="form-control" asp-items="@(new SelectList(Model.CustomerTypes,"CustomerTypeId","CustomerTypeName"))"></select>
+                    <span asp-validation-for="CustomerTypeId" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <img id="imageFile" src="@Url.Content("~/images/"+Model.ImageUrl)" width="100" />
+
+                    <label asp-for="ProFilefile" class="control-label"></label>
+                    <input onchange="readUrl(this)" type="file" id="ProFilefile" name="ProFilefile" class="invisible" />
+                </div>
+
+            </div>
+            <div class="col-md-5">
+                <button type="button" onclick="addart()" class="btn btn-warning">Add art</button>
+                @Html.Partial("_addarts", Model.SaleDetailes)
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" type="button">Back To List</button>
+            <button type="submit" class="btn btn-success">Edit Sale</button>
+        </div>
+
+    </form>
+</div>
+<script src="~/jquery/jquery.min.js"></script>
+<script>
+    function readUrl(i){
+    if(i.files && i.files[0]){
+    var reader=new FileReader();
+    reader.onload=function(e){
+    $("#imageFile").attr('src',e.target.result)
+    }
+    reader.readAsDataURL(i.files[0])
+    updateSaleIndex();
+    }
+    }
+
+    function deleteRow(btn){
+    $(btn).closest('tr').remove()
+    updateSaleIndex();
+    }
+
+    function addart(){
+    var lastIndex=parseInt($("#HIndex").val())
+    var newRow=`<tr>
+            <td>
+                    <input type="text" value="" name="SaleDetailes[${lastIndex}].ArtName" class="form-control"/>
+            </td>
+                <td>
+                    <input type="text" value="" name="SaleDetailes[${lastIndex}].Qauntity" class="form-control" />
+                </td>
+                <td>
+                    <button type="button" onclick="deleteRow(this)" class="btn btn-danger">Delete</button>
+                </td>
+            </tr>`
+            $("#ExTable tbody").append(newRow)
+            $("#HIndex").val(lastIndex+1)
+            updateSaleIndex();
+    }
+
+    function updateSaleIndex(){
+     $('#ExTable tbody tr').each(function(index){
+            $(this).find("input[name^=SaleDetailes]").each(function(){
+                var name = $(this).attr("name");
+                name = name.replace(/SaleDetailes\[\d+\]/,"SaleDetailes["+index+"]")
+                $(this).attr("name", name)
+            })
+        })
+    }
+</script>
